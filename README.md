@@ -56,9 +56,8 @@ Key specs:
 ## 🌐 Live Site
  
 This guide is live at:
-**`https://yourusername.github.io/your-repo-name/`**
+**[shubhamupreti49.github.io/Liene-Pixcut-S1](https://shubhamupreti49.github.io/Liene-Pixcut-S1/)**
  
-> Replace the URL above with your actual GitHub Pages link once deployed.
  
 ---
  
